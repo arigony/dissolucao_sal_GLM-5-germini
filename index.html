@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Termodinâmica e Dinâmica da Dissolução do NaCl</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Dinâmica da Dissolução: NaCl em H₂O</h1>
+            <p>Uma análise visual das interações íon-dipolo e da formação das esferas de solvatação.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="introducao">
+            <h2>Fundamentos Teóricos</h2>
+            <p>A dissolução do cloreto de sódio (NaCl) em água é impulsionada pelo balanço entre a <strong>energia de rede</strong> (esforço para separar os íons no cristal) e a <strong>energia de hidratação</strong> (energia liberada quando os dipolos da água estabilizam os íons isolados). A equação global é descrita como:</p>
+            <div class="equation">NaCl<sub>(s)</sub> + H₂O<sub>(l)</sub> &rarr; Na<sup>+</sup><sub>(aq)</sub> + Cl<sup>-</sup><sub>(aq)</sub></div>
+            <p>A natureza polar da molécula de água permite interações eletrostáticas direcionais. O oxigênio (parcialmente negativo, &delta;⁻) interage com os cátions Na⁺, enquanto os hidrogênios (parcialmente positivos, &delta;⁺) orientam-se para os ânions Cl⁻.</p>
+        </section>
+
+        <section id="simulacao-container">
+            <h2>Simulação de Solvatação</h2>
+            <div class="controls">
+                <button id="btn-dissolver">Iniciar Dissolução</button>
+                <button id="btn-reset">Reiniciar Retículo</button>
+                <label for="temp-slider">Energia Cinética (Temperatura):</label>
+                <input type="range" id="temp-slider" min="1" max="5" value="2">
+            </div>
+            
+            <div class="canvas-wrapper">
+                <canvas id="simulacao" width="800" height="400"></canvas>
+            </div>
+            <div class="legenda">
+                <span class="dot na"></span> Na⁺ (Cátion)
+                <span class="dot cl"></span> Cl⁻ (Ânion)
+                <span class="dot h2o"></span> H₂O (Dipolo)
+            </div>
+        </section>
+
+        <section id="grafico-container">
+            <h2>Cinética da Dissolução</h2>
+            <p>Acompanhamento em tempo real das espécies químicas no sistema.</p>
+            <canvas id="grafico" width="800" height="200"></canvas>
+        </section>
+
+        <section id="quiz">
+            <h2>Avaliação Conceitual</h2>
+            <div id="quiz-container">
+                </div>
+            <button id="btn-submit-quiz">Verificar Respostas</button>
+            <div id="quiz-feedback" class="hidden"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desenvolvido para fins de pesquisa e ensino em físico-química.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
